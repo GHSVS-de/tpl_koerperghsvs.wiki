@@ -8,3 +8,4 @@
 
 ![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/6d76ae1b-3609-4e45-be96-1648a9571760)
 
+(Thema: SassOverrides)
