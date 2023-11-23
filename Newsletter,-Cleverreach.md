@@ -4,7 +4,7 @@ ABER einzelne Textblöcke darin, können aus dem Backend heraus geändert werden
 
 Für diese Textblöcke werden Module vom Typ _"Benutzerdefiniertes" Modul ohne Editor von GHSVS verwendet_. [mod_custom_blankghsvs](https://github.com/GHSVS-de/mod_custom_blankghsvs/releases)
 
-## Text(e) über Sicherheitsabfrage
+## Text(e) oberhalb Sicherheitsabfrage
 - Für Admins: Module, die dort angezeigt werden sollen, haben Position `newsletter-text-above-captcha`.
 - Gehe in die Module _Erweiterungen > Site Module_
 - Suche nach Modulen in _Position_ `newsletter-text-above-captcha`. Es können auch mehrere sein.
@@ -12,7 +12,7 @@ Für diese Textblöcke werden Module vom Typ _"Benutzerdefiniertes" Modul ohne E
 - Im Reiter _Content_ das HTML anpassen.
 - Soll der Text gar nicht mehr angezeigt werden, dann **deaktiviere** das Modul anstatt es zu löschen, bitte!
  
-## Text(e) über Absenden/ANmelden-Button
+## Text(e) oberhalb Absenden/ANmelden-Button
 - Für Admins: Module, die dort angezeigt werden sollen, haben Position `newsletter-text-above-submit`.
 - Gehe in die Module _Erweiterungen > Site Module_
 - Suche nach Modulen in _Position_ `newsletter-text-above-submit`. Es können auch mehrere sein.
