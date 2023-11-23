@@ -2,7 +2,7 @@ Das Anmeldeformular wird durch ein Modul angezeigt, das inhaltlich nur über PHP
 
 ABER einzelne Textblöcke darin, können aus dem Backend heraus geändert werden.
 
-Für diese Textblöcke werden Module vom Typ _"Benutzerdefiniertes" Modul ohne Editor von GHSVS verwendet_. [mod_custom_blankghsvs](https://github.com/GHSVS-de/mod_custom_blankghsvs/releases)
+Für diese Textblöcke werden Module vom Typ _"Benutzerdefiniertes" Modul ohne Editor von GHSVS_ verwendet. [mod_custom_blankghsvs](https://github.com/GHSVS-de/mod_custom_blankghsvs/releases)
 
 ## Text(e) oberhalb Sicherheitsabfrage
 - Für Admins: Module, die dort angezeigt werden sollen, haben Position `newsletter-text-above-captcha`.
