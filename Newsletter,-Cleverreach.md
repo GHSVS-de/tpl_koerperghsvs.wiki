@@ -1,4 +1,4 @@
-Das Anmeldeformular wird durch ein Modul angezeigt, das inhaltlich nur über PHP-Code angepasst werden kann.
+Das Anmeldeformular wird durch ein Modul angezeigt, das inhaltlich nur über PHP-Code angepasst werden kann (siehe bei Bedarf Override `\templates\koerperghsvs\html\mod_custom\newsletter-neu.php`).
 
 ABER einzelne Textblöcke darin, können aus dem Backend heraus geändert werden.
 
