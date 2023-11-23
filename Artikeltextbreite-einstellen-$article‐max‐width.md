@@ -1,0 +1,4 @@
+- Gehe im Backend in den Template-Stil. Erweiterungen > Templates > Stile > Stil klicken > Button Template Options.
+- Menü links > Theming > Sass Overrides.
+- Suche die Variable `$article-max-width` (oder lege sie neu an, falls gelöscht wurde) und gebe einen ein. **Verwende Pixel-Werte**, endend auf `px`!
+- Wenn die maximale Breite genutzt werden soll, trage `100%` ein.
