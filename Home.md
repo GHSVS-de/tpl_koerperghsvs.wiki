@@ -6,7 +6,7 @@ Es sucht nur nach Begriffen, die in Überschriften vorhanden sind.
 
 
 ### 2) Erweiterte Suche
-Auch ein bisschen doof, aber findet wenigstens alles.
+Auch ein bisschen doof, aber findet wenigstens meist Gesuchtes.
 
 Beispiel: Suche nach Begriff _SassOverrides_
 
