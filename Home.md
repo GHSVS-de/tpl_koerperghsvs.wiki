@@ -1,4 +1,10 @@
 ## Zur Suche im Wiki
+Das Wiki-Menü ist durcheinander. Das liegt an der Denkweise von Wikis, nicht an mir.
+
+Andererseits ist mir das zu aufwendig, ein sortiertes Menü zu erstellen.
+
+Deshalb kann die Suche wichtig sein.
+
 ### 1) Seitliches Suchfeld
 Es sucht nur nach Begriffen, die in Überschriften vorhanden sind (auch Unterüberschriften).
 
