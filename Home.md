@@ -1,1 +1,26 @@
-Welcome to the tpl_koerperghsvs wiki!
+## Zur Suche im Wiki
+### 1) Seitliches Suchfeld
+Es sucht nur nach Begriffen, die in Überschriften vorhanden sind.
+
+![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/a868758b-3c4a-4973-9349-92c77041cca1)
+
+
+### Erweiterte Suche
+Auch ein bisschen doof, aber findet wenigstens alles.
+
+Beispiel: Suche nach Begriff _SassOverrides_
+
+#### SUchfeld oben klicken
+![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/19f4a713-84cd-4e12-853f-195e3daaba79)
+
+#### Suchbegriff _SassOverrides_ eingeben
+Hinter dem meist schon vorausgefüllten `repo:GHSVS-de/tpl_koerperghsvs`.
+
+![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/ff484b7f-cb30-4b76-ad74-ce1c97da8fb0)
+
+#### Enter für Suche starten
+Auf der Trefferseite UNBEDINGT links schauen, ob unter _Wiki_ Suchtreffer angezeigt werden. Die HauptSeite behauptet nämlich meist, dass NICHTS gefunden wurde.
+
+Wenn ja, halt draufklicken.
+
+![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/c4040757-26a1-404e-b541-41b2752456ce)
