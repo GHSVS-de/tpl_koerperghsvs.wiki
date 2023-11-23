@@ -1,6 +1,6 @@
 ## Zur Suche im Wiki
 ### 1) Seitliches Suchfeld
-Es sucht nur nach Begriffen, die in Überschriften vorhanden sind.
+Es sucht nur nach Begriffen, die in Überschriften vorhanden sind (auch Unterüberschriften).
 
 ![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/a868758b-3c4a-4973-9349-92c77041cca1)
 
