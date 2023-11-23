@@ -5,7 +5,7 @@ Es sucht nur nach Begriffen, die in Überschriften vorhanden sind.
 ![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/a868758b-3c4a-4973-9349-92c77041cca1)
 
 
-### Erweiterte Suche
+### 2) Erweiterte Suche
 Auch ein bisschen doof, aber findet wenigstens alles.
 
 Beispiel: Suche nach Begriff _SassOverrides_
