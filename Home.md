@@ -16,10 +16,12 @@ Beispiel: Suche nach Begriff _SassOverrides_
 #### Suchbegriff _SassOverrides_ eingeben
 Hinter dem meist schon vorausgefüllten `repo:GHSVS-de/tpl_koerperghsvs`.
 
+Oder anders: Der gesamte, einzugebende Suchstring ist `repo:GHSVS-de/tpl_koerperghsvs SassOverrides`.
+
 ![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/ff484b7f-cb30-4b76-ad74-ce1c97da8fb0)
 
 #### Enter für Suche starten
-Auf der Trefferseite UNBEDINGT links schauen, ob unter _Wiki_ Suchtreffer angezeigt werden. Die HauptSeite behauptet nämlich meist, dass NICHTS gefunden wurde.
+Auf der Trefferseite dann UNBEDINGT links schauen, ob unter _Wiki_ Suchtreffer angezeigt werden. Die HauptSeite behauptet nämlich meist, dass NICHTS gefunden wurde.
 
 Wenn ja, halt draufklicken.
 
