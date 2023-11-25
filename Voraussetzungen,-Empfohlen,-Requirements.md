@@ -18,5 +18,5 @@ Ohne wird das Template vermutlich Fehler anzeigen; mehr oder weniger heftig.
 - https://github.com/GHSVS-de/pkg_file_assetghsvs/releases
 - Dieses enthält u.a. Sass/SCSS-Dateien für Bootstrap Version 5.3.
 - Zur Info: Diese Dateien befinden sich in einem Unterordner von `/media/assetghsvs/`, sollten aber nicht geändert werden. Es sind halt Originaldateien.
-- Warum? Da sowohl Joomla als auch das Astroid Framework ziemlich rücksichtslos wechselweise die Bootstrap-Versionen hochschubsen, ein Versuch von mir, das Template-CSS selbst erst mal auf Bootstrap 5.3 festzunageln. Wie lange das Bestand haben kann, ist fraglich und ggf. Nacharbeit irgendwann nötig.
+- Warum? Da sowohl Joomla als auch das Astroid Framework ziemlich rücksichtslos wechselweise die Bootstrap-Versionen hochschubsen oder nicht, ein Versuch von mir, das Template-CSS selbst erst mal auf Bootstrap 5.3 festzunageln. Wie lange das Bestand haben kann, ist fraglich und ggf. Nacharbeit irgendwann nötig.
 
