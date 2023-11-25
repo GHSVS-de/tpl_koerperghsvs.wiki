@@ -1,4 +1,4 @@
-Ist das Plugin "CookieHint and Consent" von reDim.
+Ist das Plugin "CookieHint and Consent" von reDim. Es unterbindet das Laden jedweden Inhalts von externen Quellen; also auch Google-Crap.
 
 # Texte ändern via Sprachstrings/Sprachplatzhalter
 - Gehe nach _Sprachen > Overrides_.
