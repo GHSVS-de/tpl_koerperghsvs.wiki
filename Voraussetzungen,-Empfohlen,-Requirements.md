@@ -1,5 +1,5 @@
 # Voraussetzungen
-Ohne wird das Template vermutlich Fehler anzeigen. Mehr oder weniger heftig.
+Ohne wird das Template vermutlich Fehler anzeigen; mehr oder weniger heftig.
 
 ## Joomla
 - Während ich das hier schreibe eine Version 5.
@@ -14,6 +14,8 @@ Ohne wird das Template vermutlich Fehler anzeigen. Mehr oder weniger heftig.
 - Während ich das hier schreibe musste es aber nicht aktiviert sein. Es bringt ein paar PHP-Klassen mit, die auch ohne Aktivierung funktionieren.
 
 ## Paket _PKG_ASSETGHSVS_, das _FILE_ASSETGHSVS_ installiert
+- Während ich das hier schreibe eine Version 2023.11.03.
+- https://github.com/GHSVS-de/pkg_file_assetghsvs/releases
 - Dieses enthält u.a. Sass/SCSS-Dateien für Bootstrap Version 5.3.
 - Zur Info: Diese Dateien befinden sich in einem Unterordner von `/media/assetghsvs/`, sollten aber nicht geändert werden. Es sind halt Originaldateien.
 - Warum? Da sowohl Joomla als auch das Astroid Framework ziemlich rücksichtslos wechselweise die Bootstrap-Versionen hochschubsen, ein Versuch von mir, das Template-CSS selbst erst mal auf Bootstrap 5.3 festzunageln. Wie lange das Bestand haben kann, ist fraglich und ggf. Nacharbeit irgendwann nötig.
