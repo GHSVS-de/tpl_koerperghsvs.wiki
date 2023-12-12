@@ -4,4 +4,6 @@ Die Seite macht keine Backups mehr automatisch, wenn man ein Joomla-Update ankli
 
 Man muss also daran denken, dass man **VOR(!!)** Joomla-Updates nach `Komponenten > Akeeba Backup > Backup Now` geht und selber eines macht.
 
+Dann erst nach `Joomla-Update` gehen und updaten.
+
 TBC
