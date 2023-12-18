@@ -9,4 +9,13 @@ Man muss also daran denken, dass man
 - **VOR(!!)** Joomla-Updates nach `Komponenten > Akeeba Backup > Backup Now` geht und selber eines macht.
 - dann erst nach `Joomla-Update` geht und updatet.
 
-TBC
+## Easy Joomla Backup Pro (EJB)
+Eine weitere Backup-Komponente, die aber nicht unbedingt nötig ist. Ich verwende sie nur gerne manchmal.
+
+Es ist eine Pro-Version für die ich im Moment mitbezahle.
+
+Sollte sie irgendwann nicht mehr zu aktualisieren gehen, deinstalliere folgende 3 Erweiterungen. Siehe Bild.
+
+![image](https://github.com/GHSVS-de/tpl_koerperghsvs/assets/21013232/f0ea332f-ea45-47ab-ab41-cb7fcea7b196)
+
+
