@@ -10,6 +10,8 @@ Man muss also daran denken, dass man
 - dann erst nach `Joomla-Update` geht und updatet.
 
 ## Easy Joomla Backup Pro (EJB)
+Die ist nur für mich. Verwende du Akeeba Backup!
+
 Eine weitere Backup-Komponente, die aber nicht unbedingt nötig ist. Ich verwende sie nur gerne manchmal.
 
 Es ist eine Pro-Version für die ich im Moment bezahle, da ich ein SammelAbo habe.
